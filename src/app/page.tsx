@@ -1,6 +1,10 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import Specs from "@/components/Specs";
+import Gallery from "@/components/Gallery";
+import Features from "@/components/Features";
+import CallToAction from "@/components/CallToAction";
+import Footer from "@/components/Footer";
 
 export default function Home() {
   return (
@@ -8,16 +12,10 @@ export default function Home() {
       <Navbar />
       <Hero />
       <Specs />
-
-      {/* Tijdelijke spacer */}
-      <div className="h-screen bg-black flex items-center justify-center">
-        <p
-          style={{ fontFamily: "var(--font-outfit), sans-serif" }}
-          className="text-white/30 text-xl"
-        >
-          Hier komt de Gallery sectie...
-        </p>
-      </div>
+      <Gallery />
+      <Features />
+      <CallToAction />
+      <Footer />
     </main>
   );
 }
